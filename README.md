@@ -9,7 +9,7 @@ An interactive Excel sales and profit dashboard built with Pivot Tables, Slicers
 - **VBA Automation:** Full-screen toggle and a date-preserving refresh macro.
 
 ## How to Open
-1. Download `Sales_Dashboard_final.xlsm`.
+1. Download [Sales_Dashboard_final.xlsm](Sales_Dashboard_final.xlsm).
 2. Open the workbook in Microsoft Excel and enable macros if prompted.
 3. Use the slicers, timelines, and action buttons to explore the data.
 
@@ -22,6 +22,6 @@ Pivot Table, Slicer, Timeline, KPI kartları və VBA makroları ilə hazırlanm�
 - **Vizual qrafiklər:** Aylıq satış və mənfəət trendi, əsas alt-kateqoriyalar, çatdırılma növü və seqment bölgüsü, əsas bazarlar və regionlar üzrə satış.
 - **VBA avtomatlaşdırması:** Tam ekran rejimi keçidi və tarixləri qoruyaraq yeniləmə makrosu.
 
-1. `Sales_Dashboard_final.xlsm` faylını yükləyin.
+1. [Sales_Dashboard_final.xlsm](Sales_Dashboard_final.xlsm) faylını yükləyin.
 2. Faylı Microsoft Excel-də açın və soruşulduqda makroları aktivləşdirin.
 3. Məlumatları araşdırmaq üçün slicer, timeline və düymələrdən istifadə edin.
